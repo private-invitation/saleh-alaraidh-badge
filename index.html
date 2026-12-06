@@ -6,8 +6,8 @@
 <meta name="robots" content="noindex,nofollow">
 <title>بطاقة المصوّر</title>
 <style>
-@font-face{font-family:SS;src:url(saudi-bold.ttf?v=1796579663) format('truetype');font-weight:700;font-display:swap}
-:root{--gold:#E8A078;--gold2:#FFF3EA;--ink:#3B070B;--card:#4E0D12;--line:#6E1C22;--mute:#D2B0A8}
+@font-face{font-family:SS;src:url(saudi-bold.ttf?v=1796579794) format('truetype');font-weight:700;font-display:swap}
+:root{--gold:#E8A078;--gold2:#FFF3EA;--ink:#0C0807;--card:#1A120E;--line:#3A2A20;--mute:#A89384}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{background:var(--ink);color:var(--gold2);font-family:SS,system-ui,sans-serif}
 body{min-height:100vh;padding:28px 16px 40px;display:flex;justify-content:center}
@@ -116,7 +116,7 @@ btn.addEventListener('click',async()=>{
 });
 
 Promise.all([
-  new Promise((res,rej)=>{base.onload=res;base.onerror=rej;base.src='base.jpg?v=1796579663'}),
+  new Promise((res,rej)=>{base.onload=res;base.onerror=rej;base.src='base.jpg?v=1796579794'}),
   document.fonts.load('700 168px '+FONT,'محمد العتيبي').catch(()=>{})
 ]).then(()=>{
   ready=true;document.getElementById('wait').remove();
