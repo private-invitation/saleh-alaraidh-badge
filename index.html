@@ -22,7 +22,7 @@ input::placeholder{color:#7A6658;font-weight:400}
 .prev{position:relative;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#000;aspect-ratio:1860/2622;width:100%;max-width:400px;margin:0 auto}
 .prev canvas{display:block;width:100%;height:100%}
 .prev .wait{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:16px;color:var(--gold);background:var(--ink)}
-button{font:inherit;font-size:21px;font-weight:800;width:100%;border:0;border-radius:14px;padding:15px;cursor:pointer;background:linear-gradient(120deg,#EBA77F,#E07B4C 55%,#C4643C);color:#1A0F0B}
+button{font:inherit;font-size:21px;font-weight:800;width:100%;border:0;border-radius:14px;padding:15px;cursor:pointer;background:#B3211E;color:#FFF6EE}
 button:disabled{opacity:.3;cursor:default}
 .note{font-size:14px;color:var(--mute);text-align:center;line-height:1.8}
 .msg{font-size:16px;text-align:center;color:var(--gold);min-height:24px}
@@ -54,7 +54,7 @@ button:disabled{opacity:.3;cursor:default}
 const W=1860,H=2622;                 // A6 portrait at ~450 dpi
 const PW=297.64,PH=419.53;          // A6 in pt
 // name slot: between the divider and the gold «مصوّر» block
-const PX=930,PY=1408,PMAX=1560,START=168;
+const PX=930,PY=1384,PMAX=1560,START=168;
 const FONT='SS',COLOR='#FFF3EA';
 const cv=document.getElementById('cv'),ctx=cv.getContext('2d');
 const nm=document.getElementById('nm'),btn=document.getElementById('send'),msg=document.getElementById('msg');
